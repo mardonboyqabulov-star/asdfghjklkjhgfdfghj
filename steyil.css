@@ -1,0 +1,103 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  list-style: none;
+  text-decoration: none;
+}
+
+.h1 {
+  display: flex;
+  align-items: center;
+  gap: 80px;
+}
+h1{
+  color: white;
+}
+
+header {
+  background-color: black;
+  max-width: 1280px;
+  margin: 0 auto;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+nav{
+  display: flex;
+  justify-content: space-between ;
+}
+li a{
+  color: #FFFFFF;
+}
+input {
+  width: 200px;
+  height: 30px;
+  border-radius: 50px;
+  font-size: 1 0px;
+}
+
+.meyin {
+  padding-top: 50px;
+  width: 1280px;
+  height: 385px;
+  margin: 0 auto;
+  background-image: url("./slider2\ 2\ \(1\).png");
+}
+
+.oq {
+  color: white;
+}
+
+.ju {
+  width: 109px;
+  height: 55px;
+  background-color: green;
+}
+
+.meyin1 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+}
+
+.shoh {
+  width: 290px;
+  height: 302px;
+  box-shadow: 5px 5px 8px blue, 10px 10px 8px red, 15px 15px 8px green;
+  border: 2px solid rgba(0, 0, 0, 0.503);
+}
+
+.lo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-shadow: 2px 2px 5px red;
+}
+
+.poi {
+  width: 233px;
+  height: 62px;
+  background-color: green;
+}
+
+.opi {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 50px;
+  margin: 0 auto;
+  margin: 50px;
+}
+
+.temur {
+  color: green;
+}
+
+.mard {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+}
